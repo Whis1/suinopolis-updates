@@ -4,4 +4,4 @@ Launcher Windows del Regno di Suinopolis.
 
 [Prima installazione · versione 0.1.166](https://github.com/Whis1/suinopolis-updates/releases/tag/v0.1.166) · [Ultimo rilascio](https://github.com/Whis1/suinopolis-updates/releases/latest).
 
-Beta: https://suinopolis-beta.peppinochighini.workers.dev. I regni della beta sono separati dai salvataggi dell’ambiente precedente.
+Beta: https://king-or-subject.pages.dev. I regni della beta sono separati dai salvataggi dell’ambiente precedente.
